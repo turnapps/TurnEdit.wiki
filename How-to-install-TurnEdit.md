@@ -9,4 +9,6 @@ This manual provides how to install TurnEdit.
 ![License agreement](https://github.com/suzuki3932/TurnEdit/blob/main/screenshots/turnedit-setup-license-agreement.JPG?raw=true)  
 - Don't change Destination folder!  
 - Select or unselect additional tasks.  
-![Additional tasks](https://github.com/suzuki3932/TurnEdit/blob/main/screenshots/turnedit-setup-additional-task.JPG?raw=true)
+![Additional tasks](https://github.com/suzuki3932/TurnEdit/blob/main/screenshots/turnedit-setup-additional-task.JPG?raw=true)  
+- Click "Install".  
+- That's all!
