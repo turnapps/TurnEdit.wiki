@@ -1,6 +1,6 @@
 This manual provides how to install TurnEdit.  
 ## 1. Download TurnEdit  
-- [Click This](https://github.com/suzuki3932/TurnEdit/releases/tag/1.0).  
+- [Click This](https://github.com/suzuki3932/TurnEdit/releases).  
 - Click turnedit-setup.exe to download.  
 - If shows security warning, download anyway.  
 ## 2. Install TurnEdit
