@@ -5,6 +5,7 @@ This manual provides how to install TurnEdit.
 - If shows security warning, download anyway.  
 ## 2. Install TurnEdit
 - Execute downloaded turnedit-setup.exe.  
+- If Shows "Windows protected your PC", click "More info" and click "Run anyway".
 - Agree license agreement.  
 ![License agreement](https://github.com/suzuki3932/TurnEdit/blob/main/screenshots/turnedit-setup-license-agreement.JPG?raw=true)  
 - Don't change Destination folder!  
